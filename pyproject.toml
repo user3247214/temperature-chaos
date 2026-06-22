@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-temperature-chaos = "temperature_chaos:app"
+temperature-chaos = "temperature_chaos:main_entry"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
