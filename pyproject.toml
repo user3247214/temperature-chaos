@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temperature-chaos"
+version = "0.1.0"
+description = "Run the same prompt at multiple temperatures and analyze output diversity."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "typer>=0.12.3",
+  "transformers>=4.43.0",
+  "torch>=2.2.0",
+]
+
+[project.scripts]
+temperature-chaos = "temperature_chaos:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["temperature_chaos"]
